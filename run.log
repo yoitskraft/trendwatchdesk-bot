@@ -1,0 +1,26 @@
+[2026-12-04 15:51:39Z] [info] legacy --ci → daily charts
+[2026-12-04 15:51:39Z] [info] selected tickers: ['GOOGL', 'AMZN', 'TSLA', 'NVDA', 'AMD', 'V']
+[2026-12-04 15:51:44Z] [info] caption file written: output/caption_20261204.txt
+
+==============================
+✅ Daily charts generated:
+ - output/charts/GOOGL_chart.png
+ - output/charts/AMZN_chart.png
+ - output/charts/TSLA_chart.png
+ - output/charts/NVDA_chart.png
+ - output/charts/AMD_chart.png
+ - output/charts/V_chart.png
+Caption file: output/caption_20261204.txt
+==============================
+
+[2026-12-04 15:51:45Z] [info] legacy --ci-posters → posters
+[2026-12-04 15:51:45Z] [info] legacy --ci-posters → posters
+[2026-12-04 15:51:51Z] [info] poster saved: output/posters/AAPL_poster_20261204.png
+[2026-12-04 15:51:51Z] [info] poster saved: output/posters/AAPL_poster_20261204.png
+[2026-12-04 15:51:52Z] [info] poster saved: output/posters/AAPL_poster_20261204.png
+[2026-12-04 15:51:52Z] [info] poster saved: output/posters/AAPL_poster_20261204.png
+
+==============================
+Posters generated: 2
+==============================
+
