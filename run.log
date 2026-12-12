@@ -1,0 +1,26 @@
+[2026-12-12 00:24:01Z] [info] legacy --ci → daily charts
+[2026-12-12 00:24:01Z] [info] selected tickers: ['META', 'AMZN', 'TSLA', 'NVDA', 'AVGO', 'PLTR']
+[2026-12-12 00:24:07Z] [info] caption file written: output/caption_20261212.txt
+
+==============================
+✅ Daily charts generated:
+ - output/charts/META_chart.png
+ - output/charts/AMZN_chart.png
+ - output/charts/TSLA_chart.png
+ - output/charts/NVDA_chart.png
+ - output/charts/AVGO_chart.png
+ - output/charts/PLTR_chart.png
+Caption file: output/caption_20261212.txt
+==============================
+
+[2026-12-12 00:24:07Z] [info] legacy --ci-posters → posters
+[2026-12-12 00:24:07Z] [info] legacy --ci-posters → posters
+[2026-12-12 00:24:12Z] [info] poster saved: output/posters/AAPL_poster_20261212.png
+[2026-12-12 00:24:12Z] [info] poster saved: output/posters/AAPL_poster_20261212.png
+[2026-12-12 00:24:13Z] [info] poster saved: output/posters/AAPL_poster_20261212.png
+[2026-12-12 00:24:13Z] [info] poster saved: output/posters/AAPL_poster_20261212.png
+
+==============================
+Posters generated: 2
+==============================
+
