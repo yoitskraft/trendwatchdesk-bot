@@ -1,0 +1,31 @@
+[2026-12-18 13:46:46Z] [info] legacy --ci → daily charts
+[2026-12-18 13:46:46Z] [info] selected tickers: ['AMZN', 'GOOGL', 'MSFT', 'AAPL', 'ASML', 'SQ']
+$SQ: No data found, symbol may be delisted
+
+1 Failed download:
+['SQ']: No data found, symbol may be delisted
+[2026-12-18 13:46:55Z] [warn] no data for SQ
+[2026-12-18 13:46:55Z] [warn] chart failed for SQ
+[2026-12-18 13:46:55Z] [info] caption file written: output/caption_20261218.txt
+
+==============================
+✅ Daily charts generated:
+ - output/charts/AMZN_chart.png
+ - output/charts/GOOGL_chart.png
+ - output/charts/MSFT_chart.png
+ - output/charts/AAPL_chart.png
+ - output/charts/ASML_chart.png
+Caption file: output/caption_20261218.txt
+==============================
+
+[2026-12-18 13:46:56Z] [info] legacy --ci-posters → posters
+[2026-12-18 13:46:56Z] [info] legacy --ci-posters → posters
+[2026-12-18 13:47:02Z] [info] poster saved: output/posters/AAPL_poster_20261218.png
+[2026-12-18 13:47:02Z] [info] poster saved: output/posters/AAPL_poster_20261218.png
+[2026-12-18 13:47:04Z] [info] poster saved: output/posters/AAPL_poster_20261218.png
+[2026-12-18 13:47:04Z] [info] poster saved: output/posters/AAPL_poster_20261218.png
+
+==============================
+Posters generated: 2
+==============================
+
