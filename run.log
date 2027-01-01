@@ -1,0 +1,26 @@
+[2027-01-01 15:45:46Z] [info] legacy --ci → daily charts
+[2027-01-01 15:45:46Z] [info] selected tickers: ['NVDA', 'META', 'MSFT', 'AMZN', 'ASML', 'PYPL']
+[2027-01-01 15:45:54Z] [info] caption file written: output/caption_20270101.txt
+
+==============================
+✅ Daily charts generated:
+ - output/charts/NVDA_chart.png
+ - output/charts/META_chart.png
+ - output/charts/MSFT_chart.png
+ - output/charts/AMZN_chart.png
+ - output/charts/ASML_chart.png
+ - output/charts/PYPL_chart.png
+Caption file: output/caption_20270101.txt
+==============================
+
+[2027-01-01 15:45:54Z] [info] legacy --ci-posters → posters
+[2027-01-01 15:45:54Z] [info] legacy --ci-posters → posters
+[2027-01-01 15:46:00Z] [info] poster saved: output/posters/AAPL_poster_20270101.png
+[2027-01-01 15:46:00Z] [info] poster saved: output/posters/AAPL_poster_20270101.png
+[2027-01-01 15:46:01Z] [info] poster saved: output/posters/AAPL_poster_20270101.png
+[2027-01-01 15:46:01Z] [info] poster saved: output/posters/AAPL_poster_20270101.png
+
+==============================
+Posters generated: 2
+==============================
+
